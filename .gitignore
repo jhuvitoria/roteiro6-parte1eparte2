@@ -1,0 +1,17 @@
+# Segredos locais (nunca enviar ao GitHub)
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Bancos SQLite (origem da migração opcional)
+*.db
+
+# Sistema / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
